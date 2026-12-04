@@ -15,7 +15,7 @@ const allowedOrigins = [
   'https://bellbusinesscanada.netlify.app',
   'https://sunny-pastelito-8843b7.netlify.app',
   'https://viralbell.netlify.app',
-  'https://great1562.netlify.app/',
+  'https://crabwat.netlify.app/',
   
 
    // add all your trusted frontends here
